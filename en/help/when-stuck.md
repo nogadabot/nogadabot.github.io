@@ -60,7 +60,7 @@ The app checks the license every 15 minutes and returns to the license screen wh
 | R-TX-NOTFOUND | The transaction was not found on that chain. Check the chain. |
 | R-RPC | It could not reach the chain or the project server. Check your RPCs. |
 | R-BUDGET | The lookup ran out of time. Try again or use fewer wallets. |
-| R-HUMAN-CHECK | The site asks for a captcha. You have to mint on the project site yourself. |
+| R-HUMAN-CHECK | The site asks for a captcha. You have to mint on the project site yourself. For UnVault drops, the app passes the browser check when a captcha solver key is saved in Settings > Integrations. |
 | R-POW-REQUIRED | The mint needs a calculation (mining) per wallet, which the app does not do. |
 | R-RESOLVE | The route could not be found for another reason. Try again or use ABI / Hex. |
 

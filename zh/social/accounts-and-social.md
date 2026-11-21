@@ -17,7 +17,7 @@ Google 表单、X 关注、加入 Discord 这类白名单申请工作，也可�
 
 有任务失败时，用社交标签底部栏的 **重试失败项** 只重新运行这些任务。
 
-有验证码的任务需要在 **设置 → 集成 → 验证码求解器 API 密钥** 中填入 CapMonster、CapSolver、2captcha 或 AnySolver 之一的密钥。Discord 任务的验证码使用 AnySolver 密钥。
+**设置 → 集成 → 验证码求解器 API 密钥** 中有 CapMonster、CapSolver、2captcha 三个输入框。UnVault 要求浏览器验证时，应用按 CapSolver、2Captcha、CapMonster 的顺序使用第一个已保存的密钥。AnySolver 输入框已移除。
 
 ## 账户
 

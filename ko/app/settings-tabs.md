@@ -59,7 +59,7 @@ Flashbots를 켠 이더리움 작업에 앱 전체로 적용되는 값입니다.
 - **Discord 웹훅**: 작업이 성공하거나 실패할 때마다 Discord 채널에 짧은 알림을 올립니다. 채널 설정 → 연동 → 웹후크에서 만든 URL을 붙여넣고, 테스트 버튼으로 성공 하나와 실패 하나의 견본 알림을 받아 봅니다.
 - **PnL Alchemy URL**: 체인마다 Alchemy URL 하나입니다. 비우면 RPC 메뉴에 저장한 Alchemy 주소를 씁니다. **테스트**는 입력한 것(비어 있으면 저장된 URL)을 저장하지 않고 확인합니다.
 - **Etherscan API 키**: 컨트랙트 ABI 읽기 같은 데 씁니다. 비워도 공용 키로 돌아가고, 내 키를 넣으면 Etherscan 계열 체인에서 한도가 높아집니다.
-- **캡차 풀이 API 키**: CapMonster, CapSolver, 2captcha, AnySolver. 캡차를 만나는 소셜 작업에 씁니다.
+- **캡차 풀이 API 키**: CapMonster, CapSolver, 2captcha 칸이 있습니다. UnVault가 브라우저 확인을 요구하면 저장한 키 가운데 CapSolver, 2Captcha, CapMonster 순서로 첫 키 하나를 씁니다. AnySolver 칸은 없습니다.
 - **Nogada 캡처 브라우저 확장**: Chrome이나 Edge에 따로 붙이는 확장입니다. 지원하는 익스플로러에서 거래를 집어, 그 내용으로 채운 작업 창을 앱에서 엽니다. **확장 내려받기**로 받아 압축을 풀고, `chrome://extensions`에서 개발자 모드를 켠 뒤 **압축 해제된 확장 프로그램 로드**로 그 폴더를 넣습니다. 브라우저 버튼에 앱이 반응하지 않으면 **프로토콜 처리기 다시 등록**을 누릅니다.
 
 ## 뷰어 구매(발사 엔진)

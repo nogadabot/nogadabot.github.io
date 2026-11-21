@@ -17,7 +17,7 @@ Every type also asks for a task name, account groups, a proxy group (optional) a
 
 If some tasks fail, **Retry Failed** in the Social tab's bottom bar runs only those again.
 
-Tasks with a captcha need a key from CapMonster, CapSolver, 2captcha or AnySolver in **Settings → Integrations → Captcha Solver API Keys**. Discord tasks use the AnySolver key for captchas.
+**Settings → Integrations → Captcha Solver API Keys** has CapMonster, CapSolver and 2captcha fields. When UnVault asks for its browser check, the app uses the first saved key in the order CapSolver, 2Captcha, CapMonster. The AnySolver field is gone.
 
 ## Accounts
 

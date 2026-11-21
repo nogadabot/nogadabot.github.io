@@ -17,7 +17,7 @@ Google 폼, X 팔로우, Discord 가입 같은 화이트리스트 신청 일도 
 
 실패한 작업이 있으면 소셜 탭 아래 막대의 **실패한 것 다시 시도**로 그것만 다시 돌립니다.
 
-캡차가 있는 작업은 **설정 → 연동 → 캡차 풀이 API 키**에 CapMonster, CapSolver, 2captcha, AnySolver 가운데 하나의 키가 있어야 합니다. Discord 작업의 캡차는 AnySolver 키를 씁니다.
+**설정 → 연동 → 캡차 풀이 API 키**에는 CapMonster, CapSolver, 2captcha 칸이 있습니다. 앱은 UnVault가 브라우저 확인을 요구할 때 저장한 키를 CapSolver, 2Captcha, CapMonster 순서로 씁니다. AnySolver 칸은 없습니다.
 
 ## 계정
 

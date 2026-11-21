@@ -70,7 +70,7 @@ Under the launch method you see when Spam stops and the current **Spam Guardrail
 
 When the phase opens later, **Recommended** appears next to Spam. It means Spam fits if you start early and want to send the moment it opens. The launch method does not change until you pick it yourself.
 
-For an UnVault drop, Spam cannot be chosen: the Spam button is greyed out, gets no **Recommended**, and you use **Instant ×1**. Instant ×1 also keeps asking UnVault until the phase opens, and mints as soon as it does. On a signed-order drop like DeBugz your wallet only signs the order UnVault prepares and UnVault sends the mint; on a drop like Genesis your wallet sends the transaction UnVault prepares.
+For an UnVault drop, Spam cannot be chosen: the Spam button is greyed out, gets no **Recommended**, and you use **Instant ×1**. Instant ×1 also keeps asking UnVault until the phase opens, and mints as soon as it does. On a signed-order drop like DeBugz your wallet only signs the order UnVault prepares and UnVault sends the mint; on a drop like Genesis your wallet sends the transaction UnVault prepares. For a wallet that UnVault asks for its browser check, the app passes the check with the key saved in **Settings → Integrations → Captcha Solver API Keys**, so you do not need to open the UnVault site. If you stop and reopen the app, it keeps following submitted orders and the mint.
 
 ### Mode for OpenSea drops
 

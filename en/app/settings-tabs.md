@@ -59,7 +59,7 @@ What the lightning button on Tasks uses.
 - **Discord Webhook**: posts a short note to a Discord channel each time a task succeeds or fails. Paste a URL made in the channel's settings → Integrations → Webhooks; the test button sends one sample success and one sample failure.
 - **PnL Alchemy URLs**: one Alchemy URL per chain. Empty falls back to the Alchemy address saved in RPC. **Test** checks what you typed (or the saved URL when empty) without saving.
 - **Etherscan API Key**: used for things like reading contract ABIs. It works on a shared key when empty; your own key gets higher limits on Etherscan-family chains.
-- **Captcha Solver API Keys**: CapMonster, CapSolver, 2captcha, AnySolver, for social tasks that meet a captcha.
+- **Captcha Solver API Keys**: CapMonster, CapSolver and 2captcha fields. When UnVault asks for its browser check, the app uses the first saved key in the order CapSolver, 2Captcha, CapMonster. The AnySolver field is gone.
 - **Nogada Capture Browser Extension**: a separate add-on for Chrome or Edge. On supported explorers it picks up a transaction and opens a task window in the app with it filled in. Get it with **Download Extension**, unzip it, turn on Developer mode at `chrome://extensions`, and add the folder with **Load unpacked**. If the browser button gets no reaction from the app, click **Re-register protocol handler**.
 
 ## Buying in the Viewer (Fire Engine)

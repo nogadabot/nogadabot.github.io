@@ -59,7 +59,7 @@
 - **Discord Webhook**：每次任务成功或失败，都向 Discord 频道发一条简短通知。粘贴在频道设置 → 整合 → Webhooks 中创建的 URL，测试按钮会发来一条成功样例和一条失败样例。
 - **PnL Alchemy URL**：每条链一个 Alchemy URL。留空则使用 RPC 菜单中保存的 Alchemy 地址。**测试** 会检查你填写的 URL（留空则检查已保存的），但不保存。
 - **Etherscan API 密钥**：用于读取合约 ABI 等。留空时用公共密钥也能运行；填入自己的密钥，在 Etherscan 系列链上限额更高。
-- **验证码求解器 API 密钥**：CapMonster、CapSolver、2captcha、AnySolver，供遇到验证码的社交任务使用。
+- **验证码求解器 API 密钥**：有 CapMonster、CapSolver、2captcha 三个输入框。UnVault 要求浏览器验证时，应用按 CapSolver、2Captcha、CapMonster 的顺序使用第一个已保存的密钥。AnySolver 输入框已移除。
 - **Nogada 捕获浏览器扩展**：单独装在 Chrome 或 Edge 上的扩展。它在支持的区块浏览器上抓取交易，并在应用中打开已填好内容的任务窗口。用 **下载扩展** 下载并解压，在 `chrome://extensions` 中开启开发者模式，再用 **加载已解压的扩展程序** 添加该文件夹。点击浏览器中的按钮而应用没有反应时，点击 **重新注册协议处理程序**。
 
 ## 查看器购买（发射引擎）

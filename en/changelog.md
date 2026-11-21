@@ -2,6 +2,26 @@
 
 Newest version first. The app auto-updates to the latest version every time you open it: see [Download](getting-started/install.md) to install.
 
+## v1.0.6
+
+- UnVault wallets that are asked for its browser check can now sign in from the app. The app passes the check with the captcha solver key you saved, so you do not need to open the UnVault site.
+- Settings > Integrations > Captcha Solver API Keys: the app uses the first saved key in the order CapSolver, 2Captcha, CapMonster. The unused AnySolver field is gone.
+- UnVault: the task watches phases from its start, catches a phase that opens early or late, and checks every second in the last 10 minutes.
+- UnVault: a mint keeps going across app stop and restart, and submitted orders are followed until they answer.
+- UnVault: sign-in pacing follows UnVault's limits per address and wallet, and a session lasts until UnVault refuses it.
+- UnVault: fixed the sign-in and submit problems that kept the DeBugz phases 1 and 2 from minting, and handles Genesis mint orders.
+- The task edit screen shows the proxy group, quantity and phase for UnVault and Smart Mint tasks.
+
+## v1.0.5
+
+- UnVault: if a phase opens before the task's start, the app sends prepare right away instead of waiting for the start.
+- When UnVault asks for its browser check, the app drops the session and signs in again.
+
+## v1.0.4
+
+- When UnVault blocks this PC's requests with a 403, the task keeps trying instead of ending, and the drop lookup shows that state.
+- UnVault prepare is sent within the Cloudflare limit measured on 11-19 (20 per address, the 21st waits 60 seconds). When UnVault's state says the phase is open, prepare goes right away without waiting.
+
 ## v1.0.3
 
 - Settings > General now has the Telegram connection, right under Updates: make a connection code, disconnect, or connect again.
