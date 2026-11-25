@@ -81,7 +81,7 @@ Turn on **Action** and fields appear at the bottom of the window. They run in th
 | Action | Fields | What it does |
 |---|---|---|
 | Transfer NFT | Destination, Drain ETH, Transfer Fee | Sends the minted NFTs to the destination address. With **Drain ETH** on, it also sends all the coin left after the NFT transfer. |
-| List NFT | List Price, Expiry | Lists the minted NFTs on OpenSea at that price. Expiry runs from 1 hour to 30 days. Needs an OpenSea API key. |
+| List NFT | List Price (or Below Floor and Minimum), Expiry | Lists the minted NFTs on OpenSea at that price. Turn on **Floor** next to **List Price** to enter **Below Floor** (%) and **Minimum** instead of a price. After the mint the app then reads the collection's floor once (the cheapest listing apart from the app's own wallets' listings) and lists that much lower. If that comes out under the minimum, or there is no floor or it is not in the chain's coin, nothing is listed. Tasks that list below the floor are edited one at a time, not in bulk edit. Expiry runs from 1 hour to 30 days. Needs an OpenSea API key. |
 | Accept Offer | Minimum Offer, Gas Fee | Accepts the best offer on the minted NFTs. Leave Minimum Offer empty to accept any offer. Needs an OpenSea API key. |
 
 ## Create

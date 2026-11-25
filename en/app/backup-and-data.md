@@ -22,13 +22,26 @@ Copying the data folder instead does not work: wallets, accounts, RPCs, proxies 
 | Market watched collections | Yes |
 | P&L card backgrounds | Yes |
 | RPCs, proxies | Yes |
-| OpenSea API keys on OS API | No. Add them again. |
+| OpenSea API keys on OS API | Yes |
 | App settings | Yes |
 | License activation | No. Activate the key on the new PC. |
 
 ### What a restore does
 
 A restore swaps the portable data on this PC for what is in the backup. The data that was there is first saved as an encrypted rollback copy, so it is not lost silently. Then the app closes; open it again to use the restored data. The license activation and browser profiles on this PC stay as they were.
+
+## Automatic backup
+
+Pick **Daily** or **Weekly** in **Automatic backup** inside **Backup & Restore** and the app makes a backup file each time. It is **Off** at first.
+
+| Field | What it sets |
+|---|---|
+| Folder | Where the backup files go. At first it is `Nogada Backups` in your Documents folder; **Change** picks another. |
+| Keep | How many of the newest automatic backups in that folder are kept (1 to 99, 7 at first). The oldest automatic backups are deleted first. |
+| Password | The automatic backup files' password (at least 8 characters). The automatic backup runs only once it is saved. Windows seals it and keeps it on this PC. You need it to restore these files, so write it down somewhere else. |
+| Last | When the last one was made and its file name. If it failed, the reason shows. |
+
+While a task runs, the automatic backup waits and is made when no task runs. An automatic backup file is restored with **Restore Backup** too.
 
 ## Giving a PC or VPS to someone else
 

@@ -2,6 +2,24 @@
 
 Newest version first. The app auto-updates to the latest version every time you open it: see [Download](getting-started/install.md) to install.
 
+## v1.0.7
+
+- Telegram: mint results (succeeded and failed) and reveal watch results are sent to Telegram, plus a reminder in the 10 minutes before a task starts and a weekly report. Every Telegram notice can be switched on or off in Settings > General.
+- List NFT after a mint: the price can follow the collection floor minus a percent, and nothing is listed below the minimum price you set.
+- NFT > P&L: **All collections** shows the realized P&L of every collection on a chain, in ETH or USD, and exports CSV.
+- RPCs, proxies and OpenSea API keys are checked in the background and their state is shown. The checks can be turned off.
+- Automatic backup, daily or weekly. Backups now include your OpenSea API keys.
+- Wallets: tags and a memo for each wallet.
+- Market alerts: a percent alert can compare with the value 1 hour or 24 hours ago.
+- Command palette: press Ctrl+K to jump to any screen.
+- Smart Mint: Verse, MintBay and Ronin Market links can be set up in the task editor.
+- Task Logs: each line is short and in your app's language.
+- Updates: the update window shows download progress, the new version's notes and installing.
+- Feedback: the team's reply shows in your Feedback window and on Telegram.
+- Crash reports: if the app closes unexpectedly, the next start sends a report with private data removed. Switch in Settings > General.
+- NFT Viewer: prices under 0.01 show in full, a listing of several items shows one item's price, the Buy confirm shows the chain's coin, and a listing that asks more than the price you confirmed is skipped.
+- Fixes: bulk edit (end time, Hex data, Spam with `{id}`/`{n}`, only tasks in the same state), the minimum offer field shows the offer coin, the Verse sale menu for a series with no phases, a restore is no longer undone on close, proxy groups keep their proxies after a restart, a wallet picker's group checkbox acts only on the wallets shown, and an unused tab is gone from the NFT menu.
+
 ## v1.0.6
 
 - UnVault wallets that are asked for its browser check can now sign in from the app. The app passes the check with the captcha solver key you saved, so you do not need to open the UnVault site.

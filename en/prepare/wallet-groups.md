@@ -31,7 +31,7 @@ Private keys are stored on this PC, encrypted with your Windows account, and nev
 
 | Column | Meaning |
 |---|---|
-| Name | The wallet's name. Without a name, the end of the address shows. |
+| Name | The wallet's name. Without a name, the end of the address shows. Tags and the memo mark show here too. |
 | Balance | The balance on the chain picked at the top right. The icon next to the column title refreshes it. |
 | Address | With a copy button and an open-in-explorer button. |
 | Actions | Hover over a row for edit, send and delete. |
@@ -50,6 +50,7 @@ The search field takes part of a name or address.
 
 Tick wallets and a bar appears at the bottom.
 
+- **Tags**: add a tag to the selected wallets, or remove one from all of them. Up to two tags show next to the name, and +N for the rest. With one wallet selected, the same window has a one-line **Memo**; click **Save memo**. A wallet with a memo gets a ✎ mark next to its name; point at it to read the memo.
 - **Bulk Rename**
 - **Copy Addresses**: copies the selected addresses, one per line.
 - **Copy Private Keys**: in the confirmation, choose **Copy Keys** (keys only) or **Copy Name,Keys** (one `name,key` line each). Other programs can read the clipboard, so clear it after pasting.

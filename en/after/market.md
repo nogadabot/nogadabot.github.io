@@ -89,6 +89,7 @@ Click **New alert** and fill it in. Collection alerts can be on up to 10 collect
 | Metric | Floor price, Floor change %, Volume change %, Sales change %, Listings change %, Top offer / Floor %, Top 10 holder concentration %, RSI |
 | Condition | **At / below** or **At / above** |
 | Threshold | The value to alert at. Percent metrics take a percent. |
+| Compared with | Only for the change % metrics (floor, volume, sales, listings). Compare with the value at the **Last check**, or with the collection's value **1 hour ago** or **24 hours ago**. Until the app has watched that long, it stays quiet. |
 | Price currency | Only for floor price. Enter the currency shown next to the collection's floor. |
 | Alert interval | Alert **Once**, or **Repeat** while the condition holds. |
 

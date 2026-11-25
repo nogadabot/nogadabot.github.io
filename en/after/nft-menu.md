@@ -1,6 +1,6 @@
 # The NFT menu
 
-**NFT** is where you go after minting. The tabs at the top are **Holdings**, **P&L**, **Viewer** and **Sniper**; Sniper is not open yet (**Soon**).
+**NFT** is where you go after minting. The tabs at the top are **Holdings**, **P&L** and **Viewer**.
 
 ## Holdings
 
@@ -66,6 +66,15 @@ Once the full result is in, **Share card** makes a P&L card. Pick a **Card style
 
 Once P&L is calculated, you can turn on the **My average** line on the collection chart in Market.
 
+### All collections
+
+**All collections**, next to **Holding collections** and **Enter a collection**, adds up in one table the realized P&L of every collection the selected wallet groups traded on one chain. Pick the chain and click **Calculate**.
+
+- Each collection is counted the same way as its own P&L. A collection missing part of its history, cost or receipts is left out of the totals, and the table says how many were left out.
+- On a chain whose coin is ETH you can switch between ETH and **USD**. USD uses the ETH price now.
+- **CSV** saves the table to a file.
+- What the NFTs you still hold are worth is not here. See each collection's P&L.
+
 ## Viewer
 
 ![Viewer](../images/viewer.png)
@@ -73,12 +82,14 @@ Once P&L is calculated, you can turn on the **My average** line on the collectio
 Lays out a whole collection on one screen. Pick the chain, enter the collection contract and click **Load**. Star it to add it to your favorite collections and pick it from the list next time.
 
 - The top shows the number of tokens, listings, the floor and the reveal state (**Revealed** or not yet).
-- Tiles show the token number and the listed price. Enter an item name or ID in the search field and filter by trait with the funnel. The buttons on the right switch between list and tile views.
+- Tiles show the token number and the listed price. A price under 0.01 shows in full, and a listing of several items shows one item's price. Enter an item name or ID in the search field and filter by trait with the funnel. The buttons on the right switch between list and tile views.
 - With the rarity ranks alongside, you can spot rare tokens near the floor.
 
 ### Buying in the Viewer
 
 Tick listed tokens and click **Buy Selected Listings**. Right before each purchase the app looks the listing up again, then buys that NFT in a transaction of its own. It needs a **Buy Wallet**, set in **Settings → Fire Engine → NFT Buying**; **Buy Max Fee** there caps the gas. Listings priced in a token other than the chain's own coin cannot be bought yet.
+
+The confirm window before buying shows the **Max listed total** in the chain's coin. If a listing looked up again asks more than the price you confirmed, or is gone, that NFT is skipped and not bought.
 
 ### Watching for a reveal
 

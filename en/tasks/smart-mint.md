@@ -20,6 +20,8 @@ If you have the allowlist file, add it under **Allowlist file (optional)**. It t
 
 Click **Resolve mint route**, or press Enter in the field, and **Resolving…** shows while it looks the drop up. If several contracts match the link, it asks which one to look up. If you pasted a transaction hash, a field appears to pick the wallets to check against that transaction.
 
+With a Verse series, MintBay mint or Ronin Market launchpad link, **Set up in the task editor** shows next to **Resolve mint route**. It opens the task editor with that link and the wallet group, wallets (all of the group when none is ticked) and proxy group picked here. The task editor sets that drop up with its own fields. → [Creating a task by hand](task-form.md)
+
 ## 2. Phase selection
 
 ![Smart Mint phase selection](../images/smart-mint-result.png)

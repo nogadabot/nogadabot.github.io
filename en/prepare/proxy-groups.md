@@ -32,6 +32,8 @@ https://user:pass@192.0.2.12:8443
 
 The **Status** column shows the response time (ms) and the response code.
 
+**Auto check**, on the right of the page's title row, is the app's background check of each proxy's connection every 30 minutes. It shows how many proxies are down or slow, each row gets a colored dot, and the checks rest while a task runs. The switch next to it turns the auto checks of RPCs, proxies and OpenSea API keys on or off together. More in [RPCs and chains](rpc-and-chains.md#adding-rpcs).
+
 The row's edit button changes the proxy line and the trash button removes it.
 
 ## When you need them

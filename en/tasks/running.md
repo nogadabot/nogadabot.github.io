@@ -79,6 +79,8 @@ If the original transaction confirms first, the replacement does nothing and you
 
 A row's **⋯ → Show Logs** opens that task's record. The top sums up the wallet, gas fee, value and mode, and the filter field narrows lines with words like `FAIL`, `revert` or a wallet name. **Copy All** copies the record to paste when you ask for help.
 
+The lines are short and in your app's language. **Brief** or **All lines** decides whether each step's line shows too, and pointing at a line shows the original record. **Copy All** copies the original record as it is.
+
 The same record is also in `logs/nogada.log` next to the exe.
 
 ## Quick Task

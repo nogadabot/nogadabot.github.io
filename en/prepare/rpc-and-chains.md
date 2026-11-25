@@ -25,6 +25,8 @@ https://base-mainnet.example.com/abc
 
 Hover over **RPC** in the bottom status bar to see the health of all saved RPCs at once.
 
+**Auto check**, on the right of the page's title row, is the app's background check of your saved RPCs every 5 minutes. It shows when the last check ran and **All fine**, **Down N** or **Slow N**, and each row gets a colored dot beside **Status**. Point at the dot for the response time, how many blocks behind, or the error. While a task runs, the checks rest. The switch next to it turns the auto checks of RPCs, proxies and OpenSea API keys on or off together. The results are only shown; minting does not use them.
+
 ## How tasks use RPCs
 
 When you pick several wallets in the task window, one task is made per wallet. RPCs are shared out like this.

@@ -31,6 +31,8 @@ Keys are stored on this PC, encrypted.
 - **Test All**: checks every key in the group again.
 - **Clear Invalid**: removes keys in the group that expired or that OpenSea refused.
 
+**Auto check**, on the right of the page's title row, is the app's background check of each key every 3 hours: one request to OpenSea per key, taken from that key's quota. It shows how many keys are down or slow, each row gets a colored dot, and the checks rest while a task runs. The switch next to it turns the auto checks of RPCs, proxies and OpenSea API keys on or off together. More in [RPCs and chains](rpc-and-chains.md#adding-rpcs).
+
 The **Instant** group holds short-lived keys made by the Instant key task. Tasks that make keys are picked from the modules in [Accounts and social tasks](../social/accounts-and-social.md).
 
 ## What a key unlocks

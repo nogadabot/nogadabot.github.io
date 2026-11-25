@@ -4,7 +4,7 @@
 
 | Tab | Holds |
 |---|---|
-| General | Language, updates, Telegram connection, Backup & Restore, data export, application logs, help & contact, log out, wipe all data |
+| General | Language, updates, Telegram connection, Telegram notices, crash reports, Backup & Restore, data export, application logs, help & contact, log out, wipe all data |
 | Integrations | Captcha solver keys, Market Hub, PnL Alchemy URLs, Etherscan API key, Discord webhook, capture browser extension |
 | Fire Engine | Task defaults, OpenSea Early Start, NFT Buying, Broadcast, Flashbots, chains |
 | Quick Task Settings | Quick task wallets and RPCs per chain |
@@ -71,8 +71,15 @@ What the lightning button on Tasks uses.
 ![Settings General](../images/settings-general.png)
 
 - **Language**: English, 한국어, 简体中文, saved on this PC.
-- **Updates**: the version you have and **Check for Update**. **Force update on startup** decides what happens when a new version is out: on, it is installed at launch; off, an **Update Now** notice lets you pick the moment. Only releases signed by Nogada are accepted.
-- **Market Telegram connection**: the card right under Updates. All the app's alerts come through this connection: market alerts, the license end notice and a task's site step notices. The app decides when to send all of them, so they come only while the app is open, and nothing comes while it is closed. Next to the card's title you see **Connected** or **Not connected**. Click **Generate connection code** and a command appears; send it to the bot chat signed in with the same license as the app and it connects. The code expires after 5 minutes; after that, make the code again. After it is connected, **Disconnect Market alerts** ends it; to connect again, make a new code and send it. It is the same card as the connection card in Market's Alert Center. → [Market](../after/market.md#alert-center)
+- **Updates**: the version you have and **Check for Update**. **Force update on startup** decides what happens when a new version is out: on, it is installed at launch; off, an **Update Now** notice lets you pick the moment. Only releases signed by Nogada are accepted. While a new version downloads, a window at the bottom right shows how much has arrived (% and MB), and **What's new** opens the new version's notes. When the download is done it turns to installing; if it fails, it says why.
+- **Market Telegram connection**: the card right under Updates. All the app's alerts come through this connection: market alerts, mint results, reveal watch, task start reminders, the weekly report, the license end notice and a task's site step notices. The app decides when to send all of them, so they come only while the app is open, and nothing comes while it is closed. Next to the card's title you see **Connected** or **Not connected**. Click **Generate connection code** and a command appears; send it to the bot chat signed in with the same license as the app and it connects. The code expires after 5 minutes; after that, make the code again. After it is connected, **Disconnect Market alerts** ends it; to connect again, make a new code and send it. It is the same card as the connection card in Market's Alert Center. → [Market](../after/market.md#alert-center)
+- **Telegram notices**: under the connection card you pick which notices go to Telegram. All are on at first. Market alerts are not here: each alert has its own switch.
+  - **Mint results**: **Succeeded and failed**, **Succeeded only** or **Off**. A task group's results come as one message.
+  - **Task start reminder**: once, when the scheduled start of a task group you started is less than 10 minutes away.
+  - **Reveal watch**: when the viewer's reveal watch sees the reveal.
+  - **Site steps of a task**, **License end notice**: each has its own switch too.
+  - **Weekly report**: the week's mint results, once a week. If the app was closed then, it goes at the next start.
+- **App crash reports**: with **Send crash reports** on, when the app closes unexpectedly, what it left is sent once at the next start. Keys, addresses, e-mails and your Windows name are taken out. It is on at first.
 - **Help & Contact**: **User Guide** and **Terms & Privacy** open this guide's pages. Below them are the operator's handles: Telegram and X open in the browser, Discord copies the handle. → [Asking for help](../help/when-stuck.md#asking-for-help)
 
 The rest of the General tab (**Backup & Restore**, **Export Data**, **Application Logs**, **Log Out**, **Wipe All Data**) is in [Backup and data](backup-and-data.md).

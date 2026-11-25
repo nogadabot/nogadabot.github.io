@@ -130,6 +130,10 @@ Check the state of **Settings → Integrations → Market Hub** and refresh.
 
 ## Asking for help
 
+**Feedback** at the top of the app sends ideas, feedback and bug reports straight to the Nogada team. Pick the type, write **Your message** and send. With **Send diagnostics file too** on, the app's log files are attached; keys in addresses and proxy passwords are removed before sending. You can attach up to 3 screenshots. Open **My feedback** at the bottom of the window to see what you sent, its state and the **Reply from the team**. If you have a bot chat signed in with the same license as the app, the reply also comes to that Telegram chat.
+
+To ask the operator directly:
+
 1. For a task problem, open that task's **⋯ → Show Logs** and click **Copy All**.
 2. In **Settings → General → Application Logs**, click **Send Logs**. Write what happened in **Reason** (optional, up to 500 characters) and send. When the upload finishes, the app shows the log bundle's ID. Wallet keys, RPC API keys and proxy credentials are never in the bundle.
 3. Send that ID and the copied task log to the operator on any of these:

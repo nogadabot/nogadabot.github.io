@@ -28,8 +28,13 @@ The menu shows only icons until you move the mouse over it; then it opens and sh
 ## Top bar
 
 - **User Guide**: opens this guide in your browser.
+- **Feedback**: opens a window that sends ideas, feedback and bug reports straight to the Nogada team. → [Asking for help](../help/when-stuck.md#asking-for-help)
 - **Manual Task**: goes to Tasks and opens the **Create Task** window. Works from any screen.
 - The three buttons at the far right are minimize, fullscreen and close. Close quits the app completely.
+
+## Command palette
+
+Press **Ctrl+K** to open the command palette. Type to filter, and Enter opens one. It has every screen of the menu (including Market's **Alert Center**, **Mint Calendar** and **Watchlist**) and **Send feedback**. Move with ↑↓; Esc or Ctrl+K again closes it. It does not open while another window is open.
 
 ## Bottom status bar
 
