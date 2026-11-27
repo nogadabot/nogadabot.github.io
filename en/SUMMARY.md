@@ -44,5 +44,6 @@
 ## Help
 
 * [When you are stuck](help/when-stuck.md)
+* [Security](help/security.md)
 * [Terms and privacy](help/terms-and-privacy.md)
 * [Changelog](changelog.md)
