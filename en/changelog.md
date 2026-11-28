@@ -2,6 +2,11 @@
 
 Newest version first. The app auto-updates to the latest version every time you open it: see [Download](getting-started/install.md) to install.
 
+## v1.0.8
+
+- Announcement channel: the **Announcement channel** button at the top of the app, on the license screen and in Settings > General > Help & Contact opens our Telegram announcement channel [@NOGADABOT](https://t.me/NOGADABOT).
+- Security update: the app's network and encryption components and its build tools were raised to versions with known vulnerabilities fixed.
+
 ## v1.0.7
 
 - Telegram: mint results (succeeded and failed) and reveal watch results are sent to Telegram, plus a reminder in the 10 minutes before a task starts and a weekly report. Every Telegram notice can be switched on or off in Settings > General.

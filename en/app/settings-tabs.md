@@ -80,7 +80,7 @@ What the lightning button on Tasks uses.
   - **Site steps of a task**, **License end notice**: each has its own switch too.
   - **Weekly report**: the week's mint results, once a week. If the app was closed then, it goes at the next start.
 - **App crash reports**: with **Send crash reports** on, when the app closes unexpectedly, what it left is sent once at the next start. Keys, addresses, e-mails and your Windows name are taken out. It is on at first.
-- **Help & Contact**: **User Guide** and **Terms & Privacy** open this guide's pages. Below them are the operator's handles: Telegram and X open in the browser, Discord copies the handle. → [Asking for help](../help/when-stuck.md#asking-for-help)
+- **Help & Contact**: **Announcement channel** opens the Telegram announcement channel @NOGADABOT. **User Guide** and **Terms & Privacy** open this guide's pages. Below them are the operator's handles: Telegram and X open in the browser, Discord copies the handle. → [Asking for help](../help/when-stuck.md#asking-for-help)
 
 The rest of the General tab (**Backup & Restore**, **Export Data**, **Application Logs**, **Log Out**, **Wipe All Data**) is in [Backup and data](backup-and-data.md).
 

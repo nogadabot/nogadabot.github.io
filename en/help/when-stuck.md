@@ -130,6 +130,8 @@ Check the state of **Settings → Integrations → Market Hub** and refresh.
 
 ## Asking for help
 
+Nogada posts its announcements on the Telegram channel [@NOGADABOT](https://t.me/NOGADABOT). You can also open it from **Announcement channel** at the top of the app or from **Settings → General → Help & Contact**.
+
 **Feedback** at the top of the app sends ideas, feedback and bug reports straight to the Nogada team. Pick the type, write **Your message** and send. With **Send diagnostics file too** on, the app's log files are attached; keys in addresses and proxy passwords are removed before sending. You can attach up to 3 screenshots. Open **My feedback** at the bottom of the window to see what you sent, its state and the **Reply from the team**. If you have a bot chat signed in with the same license as the app, the reply also comes to that Telegram chat.
 
 To ask the operator directly:

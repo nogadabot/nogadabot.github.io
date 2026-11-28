@@ -28,6 +28,7 @@ The menu shows only icons until you move the mouse over it; then it opens and sh
 ## Top bar
 
 - **User Guide**: opens this guide in your browser.
+- **Announcement channel**: opens [@NOGADABOT](https://t.me/NOGADABOT), the Telegram channel where Nogada posts its announcements, in your browser. The button has a green dot until you click it once.
 - **Feedback**: opens a window that sends ideas, feedback and bug reports straight to the Nogada team. → [Asking for help](../help/when-stuck.md#asking-for-help)
 - **Manual Task**: goes to Tasks and opens the **Create Task** window. Works from any screen.
 - The three buttons at the far right are minimize, fullscreen and close. Close quits the app completely.
