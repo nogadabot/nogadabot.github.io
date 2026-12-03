@@ -28,7 +28,7 @@ RPC가 없어도 앱은 체인마다 정해진 공개 RPC로 보냅니다. 하�
 
 → [스마트 민트](../tasks/smart-mint.md)
 
-OpenSea 화이트리스트처럼 지갑마다 서명된 민팅 데이터를 받아야 하는 드롭은 **실행 설정**의 **방식**에서 받는 방법을 고릅니다. 익명 모드는 프록시 IP로 받고, OpenSea API와 듀얼 모드는 등록한 OpenSea API 키를 씁니다. 지갑이 많다면 둘 다 준비해 두세요. → [프록시](../prepare/proxy-groups.md), [OpenSea API 키](../prepare/opensea-keys.md)
+OpenSea 화이트리스트처럼 지갑마다 서명된 민팅 데이터를 받아야 하는 드롭은 **실행 설정**의 **방식**에서 받는 방법을 고릅니다. 익명 모드는 프록시 IP로 받고, OpenSea API와 듀얼 모드는 등록한 OpenSea API 키를 씁니다. Developer 키가 있으면 일반 모드와 익명 모드도 시작 앞뒤에는 키로 함께 묻습니다. 지갑이 많다면 둘 다 준비해 두세요. → [프록시](../prepare/proxy-groups.md), [OpenSea API 키](../prepare/opensea-keys.md)
 
 ## 5. 작업 화면에서 시작하기
 

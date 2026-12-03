@@ -24,6 +24,7 @@
 * [작업 실행과 부스트](tasks/running.md)
 * [번들과 컨트랙트](tasks/bundles.md)
 * [얼리 콜](tasks/early-calls.md)
+* [체커](tasks/checker.md)
 
 ## NFT와 마켓
 

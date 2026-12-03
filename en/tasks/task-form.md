@@ -45,12 +45,16 @@ For an OpenSea drop you get these fields:
 
 - **Mode**: how each wallet's signed mint data is fetched.
   - **Normal Mode**: each wallet signs in to OpenSea and fetches it.
-  - **Anonymous Mode**: fetches without signing in, through the task's proxies. An API key is used only for wallets that got nothing.
+  - **Anonymous Mode**: fetches without signing in, through the task's proxies. An API key is used for wallets that got nothing.
   - **OpenSea API**: fetches with the keys on OS API. You need a key to pick it.
   - **Dual Mode**: asks through Normal Mode and the OpenSea API at the same time and uses whichever answers first. You need a key to pick it.
-  - With no key at all, the field name says **needs OpenSea API key**.
+  - With Developer keys saved, **Normal Mode and Anonymous Mode also** ask with the keys around the start of an allowlist drop (GTD, FCFS) and use whichever answers first, in a bundle too.
+  - With no key at all, the field name says **needs OpenSea API key**. Hover the ⓘ next to the field name for what each mode does.
+  - For an allowlist drop, several Developer keys give the fastest answers, whatever the mode. **Dual Mode** asks both ways, so a key that fails does not stop it. A Developer key answers 120 requests at once, an Instant key 5. A wallet's requests are spread over up to 5 keys, and with a proxy group picked each key goes through a proxy of its own. If one key or one proxy is slow or blocked, the wallet mints with the answer from another. How to make keys and how many you need is in [OpenSea API keys](../prepare/opensea-keys.md).
+  - Start the task **at least 30 seconds before** the start time. In that time the app has OpenSea check the wallet. At a busy drop that check takes seconds if it is done at the start time.
+  - For a first come, first served drop the fastest settings are **Simulate off, with Max Fee, Priority Fee and Gas Limit typed in**. The app then sends as soon as it has the mint data, without asking the node anything more. With over 60 wallets this matters more, because a public RPC takes only so many requests at once.
 - **API Lanes**: can be picked only with OpenSea API and Dual Mode.
-- **OpenSea Routing**: the left field is the OS API key group to use (**All** is every key), the right field the proxy group the requests go through. With Dual Mode a **Route API to Proxy** switch appears next to the field name to send the API requests through proxies too.
+- **OpenSea Routing**: the left field is the OS API key group to use (**All** is every key; with keys saved you can pick it in any mode), the right field the proxy group the requests go through. With Dual Mode a **Route API to Proxy** switch appears next to the field name to send the API requests through proxies too.
 - **NFT Amount**: how many each wallet mints. If there is a per-wallet limit, it shows next to the field.
 - **Price per NFT**: the highest price per NFT you will pay. If the price OpenSea gives at fire time is higher, the task stops instead of sending.
 

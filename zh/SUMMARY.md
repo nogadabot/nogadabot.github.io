@@ -24,6 +24,7 @@
 * [运行任务与加速](tasks/running.md)
 * [捆绑与合约](tasks/bundles.md)
 * [早期项目](tasks/early-calls.md)
+* [检查器](tasks/checker.md)
 
 ## NFT 与市场
 

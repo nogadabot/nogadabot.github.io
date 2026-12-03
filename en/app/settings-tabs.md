@@ -40,7 +40,9 @@ App-wide values for Ethereum tasks with Flashbots on.
 
 ### OpenSea Early Start
 
-When on, tasks start asking OpenSea for mint data 1 second before the start time and return to their own delay once the start time arrives. No transaction leaves early. Big task groups spend more API quota this way.
+On by default. On or off, tasks for OpenSea allowlist stages (GTD, FCFS) ask for mint data several times around the start time and use the first answer.
+
+When on, requests over API keys start earlier, up to 1 second before the start time while the keys have quota for it. That helps when this PC's clock is slow and uses more of the key. Without Developer keys, Normal Mode and Anonymous Mode are the same on or off. No transaction leaves early.
 
 ### Chains
 

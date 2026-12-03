@@ -28,7 +28,7 @@
 
 → [智能铸造](../tasks/smart-mint.md)
 
-像 OpenSea 白名单这样每个钱包都需要签名铸造数据的 Drop，在 **执行设置** 的 **模式** 中选择获取方式。匿名模式通过代理 IP 获取，OpenSea API 和双模式使用已登记的 OpenSea API 密钥。钱包较多时，两者都准备好。→ [代理](../prepare/proxy-groups.md)、[OpenSea API 密钥](../prepare/opensea-keys.md)
+像 OpenSea 白名单这样每个钱包都需要签名铸造数据的 Drop，在 **执行设置** 的 **模式** 中选择获取方式。匿名模式通过代理 IP 获取，OpenSea API 和双模式使用已登记的 OpenSea API 密钥。有 Developer 密钥时，普通模式和匿名模式在开始前后也会同时用密钥请求。钱包较多时，两者都准备好。→ [代理](../prepare/proxy-groups.md)、[OpenSea API 密钥](../prepare/opensea-keys.md)
 
 ## 5. 在任务页面启动
 

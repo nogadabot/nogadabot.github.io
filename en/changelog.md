@@ -2,6 +2,18 @@
 
 Newest version first. The app auto-updates to the latest version every time you open it: see [Download](getting-started/install.md) to install.
 
+## v1.0.9
+
+- OpenSea allowlist drops (GTD, FCFS): wallets are checked with OpenSea before the start, and the mint data is asked for several times around it, in every mode and in bundles. Whichever answer comes first is used.
+- With Developer keys saved, every mode also asks with the keys around the start, spread over up to 5 keys and your proxies.
+- Robinhood: every way of sending (bundles and Boost too) goes to your RPC and to the chain's sequencer at the same time.
+- Simulate with many wallets: the app asks the node once per wallet instead of twice, so it no longer runs into public RPC limits.
+- UnVault: Genesis Bugz on UnVault's new sign-in and mint services.
+- [Checker](tasks/checker.md): a new menu under Minting. Check a drop's list for your wallet groups phase by phase, and make tasks for the eligible wallets.
+- OpenSea: early start is on by default, and the tooltips say what each mode needs.
+- The P&L share card shows the guide address.
+- Fixed: a wallet on two stages' lists could be given the earlier stage's data; an OpenSea sign-in stuck on a dead proxy; a task whose chain or contract was changed could mint another drop; OpenSea on ApeChain; a transaction whose answer was lost could be sent twice.
+
 ## v1.0.8
 
 - Announcement channel: the **Announcement channel** button at the top of the app, on the license screen and in Settings > General > Help & Contact opens our Telegram announcement channel [@NOGADABOT](https://t.me/NOGADABOT).

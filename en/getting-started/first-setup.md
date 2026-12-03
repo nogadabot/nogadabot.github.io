@@ -28,7 +28,7 @@ In **Smart Mint**, paste the mint link, the contract address, or a mint transact
 
 → [Smart Mint](../tasks/smart-mint.md)
 
-For drops where each wallet needs signed mint data, such as an OpenSea allowlist, pick how the data is fetched in **Mode** under **Execution settings**. Anonymous Mode fetches it over proxy IPs; OpenSea API and Dual Mode use your registered OpenSea API keys. With many wallets, have both ready. → [Proxies](../prepare/proxy-groups.md), [OpenSea API keys](../prepare/opensea-keys.md)
+For drops where each wallet needs signed mint data, such as an OpenSea allowlist, pick how the data is fetched in **Mode** under **Execution settings**. Anonymous Mode fetches it over proxy IPs; OpenSea API and Dual Mode use your registered OpenSea API keys. With Developer keys, Normal Mode and Anonymous Mode also ask with the keys around the start. With many wallets, have both ready. → [Proxies](../prepare/proxy-groups.md), [OpenSea API keys](../prepare/opensea-keys.md)
 
 ## 5. Start it from Tasks
 

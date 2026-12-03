@@ -24,6 +24,7 @@
 * [Running tasks and Boost](tasks/running.md)
 * [Bundles and contracts](tasks/bundles.md)
 * [Early Calls](tasks/early-calls.md)
+* [Checker](tasks/checker.md)
 
 ## NFTs and market
 
